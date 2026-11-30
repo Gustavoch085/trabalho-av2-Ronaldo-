@@ -36,7 +36,7 @@ projeto-avaliacao/
 
 ## Como rodar
 
-Precisa ter o Node.js instalado (usei a versão 22).
+Precisa ter o Node.js instalado, versão 20.9 ou mais nova (usei a 22).
 
 Tem que rodar os dois projetos ao mesmo tempo, cada um em um terminal.
 
