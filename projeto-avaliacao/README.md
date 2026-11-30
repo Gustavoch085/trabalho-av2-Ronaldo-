@@ -4,6 +4,13 @@ Trabalho da AV2. É um sistema acadêmico bem simples com um backend em Node.js 
 
 O backend guarda alunos, cursos e professores em arrays na memória (não tem banco de dados) e o frontend busca esses dados com `fetch()` e mostra em cards.
 
+## Integrantes
+
+| Nome                                  | Matrícula |
+| ------------------------------------- | --------- |
+| Gustavo Chaves Sampaio                | 56054304  |
+| Fransisco Miguel Peixoto Alburquerque | 5605409   |
+
 ## Estrutura das pastas
 
 ```
